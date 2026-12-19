@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="banner-paper.svg">
-  <img alt="a bright star with crossing lines of light and drifting dust" src="banner-night.svg" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="star-paper.svg">
+  <img alt="a bright star with crossing lines of light and drifting dust" src="star-night.svg" width="100%">
 </picture>
 
 # aman kazi
