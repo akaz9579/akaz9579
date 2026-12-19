@@ -5,7 +5,7 @@
 
 # aman kazi
 
-cs & math at uconn, class of 2028. last summer i built llm tools at webster bank that cut loan review time by an estimated 40%. i build apps for myself and write poetry when the code stops working.
+cs & math @ uconn | prev swe/ai | webster bank | 2x hackathon winner
 
 [portfolio](https://amankportfolio-zeta.vercel.app) / [linkedin](https://www.linkedin.com/in/aman-h-k/) / [email](mailto:akaz9579@gmail.com)
 
