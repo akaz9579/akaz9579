@@ -1,9 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="banner-paper.svg">
-  <img alt="a bright star with crossing lines of light and drifting dust" src="banner-night.svg" width="100%">
+  <img alt="Aman Kazi, written beside a bright star with crossing lines of light and drifting dust" src="banner-night.svg" width="100%">
 </picture>
-
-# aman kazi
 
 cs student at uconn, concentrating in ai with a math minor, class of 2028. last summer i built ai tooling for loan review at webster bank. i like to code (i guess) and write poetry.
 
