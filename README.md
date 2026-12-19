@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="banner-paper.svg">
-  <img alt="Aman Kazi, written beside a bright star with crossing lines of light and drifting dust" src="banner-night.svg" width="100%">
+  <img alt="a bright star with crossing lines of light and drifting dust" src="banner-night.svg" width="100%">
 </picture>
 
-cs student at uconn, concentrating in ai with a math minor, class of 2028. last summer i built ai tooling for loan review at webster bank. i like to code (i guess) and write poetry.
+# aman kazi
+
+cs & math at uconn, class of 2028. last summer i built llm tools at webster bank that cut loan review time by an estimated 40%. i build apps for myself and write poetry when the code stops working.
 
 [portfolio](https://amankportfolio-zeta.vercel.app) / [linkedin](https://www.linkedin.com/in/aman-h-k/) / [email](mailto:akaz9579@gmail.com)
 
