@@ -5,7 +5,7 @@
 
 # aman kazi
 
-cs & math @ uconn | prev swe/ai | webster bank | 2x hackathon winner
+incoming swe @ savant systems | prev swe/ai | webster bank | 2x hackathon winner | cs & math @ uconn
 
 [portfolio](https://amankportfolio-zeta.vercel.app) / [linkedin](https://www.linkedin.com/in/aman-h-k/) / [email](mailto:akaz9579@gmail.com)
 
